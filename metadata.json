@@ -1,0 +1,6 @@
+{
+  "name": "استودیو ایجنت تلگرام کلادفلر",
+  "description": "معماری، شبیه‌ساز زنده و مولد کد کامل ربات ایجنت تلگرام روی Cloudflare Workers، D1، OpenRouter BYOK، Workers AI و مینی‌اپ داخلی تلگرام.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
